@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1767776933144,
+    "nome": "Teclado",
+    "categoria": "perifericos",
+    "quantidade": 6,
+    "preco": 135
+  },
+  {
+    "id": 1767777046207,
+    "nome": "Mouse",
+    "categoria": "Perif�ricos",
+    "quantidade": 7,
+    "preco": 78
+  }
+]
