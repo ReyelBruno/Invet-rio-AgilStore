@@ -1,7 +1,7 @@
 {
   "name": "agil-store-project",
   "version": "1.0.0",
-  "description": "",
+  "description": "Este projeto é uma aplicação de terminal (CLI) desenvolvida em Node.js para o gerenciamento automatizado do inventário da loja AgilStore.",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -12,5 +12,14 @@
   "type": "commonjs",
   "dependencies": {
     "readline-sync": "^1.4.10"
-  }
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ReyelBruno/Invet-rio-AgilStore.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ReyelBruno/Invet-rio-AgilStore/issues"
+  },
+  "homepage": "https://github.com/ReyelBruno/Invet-rio-AgilStore#readme"
 }

@@ -12,5 +12,12 @@
     "categoria": "Perif�ricos",
     "quantidade": 7,
     "preco": 78
+  },
+  {
+    "id": 1767930036098,
+    "nome": "Monitor",
+    "categoria": "Hardware",
+    "quantidade": 12,
+    "preco": 754
   }
 ]
